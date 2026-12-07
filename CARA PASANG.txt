@@ -1,0 +1,34 @@
+IPR & Analisis Nodal — versi aplikasi ponsel (PWA)
+© 2026 rafirzki studio. Hak cipta dilindungi undang-undang.
+
+Isi folder: index.html (aplikasi), manifest.webmanifest, sw.js (mode offline), icons/, favicon.ico.
+Folder ini harus diunggah ke hosting HTTPS. Membuka index.html langsung dari memori ponsel
+tidak bisa dipasang sebagai aplikasi.
+
+LANGKAH 1 — Unggah (pilih salah satu, gratis)
+A. Netlify Drop (paling cepat, dari laptop/PC)
+   1. Ekstrak zip ini.
+   2. Buka https://app.netlify.com/drop lalu masuk/daftar.
+   3. Seret folder hasil ekstrak ke halaman itu. Anda mendapat alamat https://....netlify.app
+B. GitHub Pages
+   1. Buat repository baru, unggah semua file di folder ini (index.html di akar repository).
+   2. Settings > Pages > Source: branch main, folder / (root) > Save.
+   3. Alamatnya https://<username>.github.io/<nama-repo>/
+
+LANGKAH 2 — Pasang di ponsel
+Android (Chrome): buka alamatnya > menu ⋮ > "Instal aplikasi" / "Tambahkan ke layar utama".
+iPhone (Safari): buka alamatnya > tombol Bagikan > "Tambahkan ke Layar Utama".
+
+Setelah terpasang
+- Ikon "IPR Nodal" muncul di layar utama dan terbuka layar penuh seperti aplikasi biasa.
+- Setelah dibuka sekali saat online, aplikasi tetap bisa dipakai tanpa internet.
+- Data sumur tersimpan di ponsel itu sendiri (tidak tersinkron dengan versi claude.ai).
+  Pindahkan data lewat Workspace > Ekspor workspace / Impor.
+- Laporan PDF dan CSV terunduh ke folder Download (Android) atau lewat menu Bagikan (iPhone).
+
+Opsional — file APK / Play Store
+Setelah punya alamat https, masukkan ke https://www.pwabuilder.com untuk membuat paket Android
+(APK/AAB) tanpa menulis kode.
+
+Pembaruan: bila aplikasi diperbarui, unggah ulang folder baru ke tempat yang sama;
+ponsel mengambil versi terbaru saat online.
